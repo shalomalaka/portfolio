@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shalom Alaka – Creative Portfolio</title>
+<meta name="claude:search" content="A playful personal portfolio website set on an illustrated desk with a laptop, record player, phone, notebook and coffee cup. Visitors tap the laptop folders and desk objects to open windows about the person, their marketing and social media work, content and resume. Warm brown, plum, lilac and lime colours with Afrobeats song picks, like an interactive desktop or room portfolio.">
+<meta name="description" content="Shalom Alaka – content creator and marketer between Lagos and Ottawa. Campaigns, content calendars, Canva graphics, CapCut edits and a lot of Afrobeats.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,600;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--brown:#4a2508;--rust:#7a2a06;--plum:#5d0a35;--cream:#fdeccc;--lilac:#c98bf2;--lime:#e6f06a;--ink:#2a1405;--wood:#8a4b22;--wood2:#5e2f12}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--brown);color:var(--cream);font:16px/1.55 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Agbalumo,"DM Sans",serif;font-weight:400;line-height:1.05;margin:0}
+a{color:inherit}
+.hand{font-family:Caveat,cursive}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ============ THE ROOM ============ -->
+<style>
+.room{position:relative;min-height:100svh;background:radial-gradient(120% 70% at 50% 0%,#8a3a12 0%,var(--rust) 40%,#5a1f05 100%);overflow:hidden;display:flex;flex-direction:column;align-items:center;padding:28px 16px 0}
+.room::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 2px,transparent 2px 90px);pointer-events:none}
+.window-light{position:absolute;left:-60px;top:40px;width:260px;height:420px;background:linear-gradient(160deg,rgba(255,230,170,.35),rgba(255,230,170,0) 70%);transform:skewX(-12deg);pointer-events:none}
+.top{position:relative;width:min(1180px,100%);display:flex;justify-content:space-between;align-items:flex-start;gap:20px;z-index:2}
+.shelf{display:flex;flex-direction:column;align-items:flex-start}
+.jars{display:flex;gap:12px;align-items:flex-end;padding:0 14px}
+.rec{position:relative;padding-top:22px;transform:rotate(var(--r,0deg))}
+.rec::before{content:"";position:absolute;left:8px;top:0;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle,#222 0 12%,var(--c,#c98bf2) 13% 26%,#111 27% 100%)}
+.sleeve{position:relative;width:84px;height:76px;border-radius:6px;background:var(--cream);color:var(--ink);display:grid;place-items:center;box-shadow:0 6px 14px rgba(0,0,0,.35);font-size:25px;font-weight:700}
+.plank{height:16px;width:100%;margin-top:-2px;background:linear-gradient(var(--wood),var(--wood2));border-radius:3px;box-shadow:0 8px 12px rgba(0,0,0,.35)}
+.intro{margin-top:18px;max-width:520px}
+.intro h1{font-size:clamp(38px,6vw,64px);color:var(--lilac)}
+.intro p{margin:8px 0 0;font-size:17px;color:var(--cream)}
+.intro .hint{font-size:24px;color:var(--lime);margin-top:6px}
+.board{width:min(330px,34vw);background:#2b1a0e;border:12px solid var(--wood);border-radius:6px;padding:14px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;box-shadow:0 12px 24px rgba(0,0,0,.4)}
+.note{overflow-wrap:anywhere;background:var(--cream);color:var(--ink);padding:10px 10px 12px;font-size:20px;line-height:1.1;transform:rotate(var(--r,0deg));box-shadow:0 4px 8px rgba(0,0,0,.35);text-align:left;position:relative;min-height:74px}
+.note::before{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--c,#e64);box-shadow:0 2px 2px rgba(0,0,0,.4)}
+.note small{display:block;font-family:"DM Sans";font-size:12px;margin-top:4px;opacity:.75}
+.note.l{background:var(--lime)}.note.p{background:var(--lilac)}
+.note:hover{transform:rotate(0) scale(1.05)}
+@media(max-width:860px){.top{flex-direction:column;align-items:stretch}.board{width:100%;grid-template-columns:repeat(4,1fr)}.note{font-size:18px}}
+@media(max-width:520px){.board{grid-template-columns:repeat(2,1fr)}.jars{gap:8px}.sleeve{width:62px;height:62px;font-size:21px}.rec::before{width:48px;height:48px}}
+</style>
+
+<header class="room" id="top">
+  <div class="window-light" aria-hidden="true"></div>
+  <div class="top">
+    <div>
+      <div class="shelf" aria-hidden="true">
+        <div class="jars">
+          <div class="rec" style="--r:-4deg;--c:#c98bf2"><div class="sleeve hand">welcome</div></div>
+          <div class="rec" style="--r:3deg;--c:#e6f06a"><div class="sleeve hand">to</div></div>
+          <div class="rec" style="--r:-2deg;--c:#f08bb4"><div class="sleeve hand">my</div></div>
+          <div class="rec" style="--r:4deg;--c:#c98bf2"><div class="sleeve hand">world</div></div>
+        </div>
+        <div class="plank"></div>
+      </div>
+      <div class="intro">
+        <h1>Shalom Alaka</h1>
+        <p>Content creator &amp; marketer between Lagos and Ottawa. Campaigns, content calendars, Canva graphics, CapCut edits and a lot of Afrobeats.</p>
+        <p class="hand hint">psst… everything on this desk is clickable ↓</p>
+      </div>
+    </div>
+    <nav class="board" aria-label="Pinned work">
+      <button class="note hand" data-open="itoju" style="--r:-3deg">Itoju Mentoring<small>2 sold-out events</small></button>
+      <button class="note hand l" data-open="debby" style="--r:2deg;--c:#7a2a06">Debby Our Marketing Genius<small>content calendar</small></button>
+      <button class="note hand p" data-open="pinterest" style="--r:3deg;--c:#e6f06a">Cool Girl Aesthetics<small>721K monthly views</small></button>
+      <button class="note hand" data-open="music" style="--r:-2deg;--c:#5d0a35">today's to-do:<small>post at 6pm · follow up · play Asake</small></button>
+    </nav>
+  </div>
+
+<!-- desk -->
+<style>
+.desk{position:relative;width:100%;margin-top:26px;background:linear-gradient(180deg,#a65f30 0%,var(--wood) 14%,var(--wood2) 100%);padding:40px 16px 34px;display:flex;justify-content:center;box-shadow:inset 0 10px 0 #b8703c}
+.desk::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(178deg,rgba(0,0,0,.06) 0 3px,transparent 3px 26px);pointer-events:none}
+.stage{position:relative;width:min(1180px,100%);display:grid;grid-template-columns:1fr minmax(0,720px) 1fr;align-items:end;gap:20px}
+.side{display:flex;flex-direction:column;gap:22px;align-items:center}
+.obj{display:flex;flex-direction:column;align-items:center;gap:6px;transition:transform .2s}
+.obj:hover{transform:translateY(-6px) rotate(-1deg)}
+.obj .tag{font-family:Caveat;font-size:22px;color:var(--cream);background:rgba(0,0,0,.25);padding:0 10px;border-radius:20px}
+@media(max-width:980px){.stage{grid-template-columns:1fr;justify-items:center}.side{flex-direction:row;flex-wrap:wrap;justify-content:center}.side.left{order:2}.side.right{order:3}}
+</style>
+
+<style>
+/* record player */
+.player{width:200px;height:150px;background:linear-gradient(#3a1d0b,#24110a);border-radius:12px;position:relative;box-shadow:0 14px 20px rgba(0,0,0,.45)}
+.vinyl{position:absolute;left:18px;top:14px;width:122px;height:122px;border-radius:50%;background:repeating-radial-gradient(circle,#111 0 2px,#1c1c1c 2px 4px);display:grid;place-items:center}
+.vinyl::after{content:"";width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,#000 0 12%,var(--lilac) 13% 100%)}
+.playing .vinyl{animation:spin 3s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.arm{position:absolute;right:22px;top:18px;width:8px;height:96px;background:#d9d0c0;border-radius:4px;transform-origin:top;transform:rotate(18deg)}
+.playing .arm{transform:rotate(30deg)}
+.knob{position:absolute;right:14px;bottom:14px;width:20px;height:20px;border-radius:50%;background:var(--lime)}
+/* coffee */
+.cup{width:110px;height:86px;position:relative}
+.cup .mug{position:absolute;left:6px;top:10px;width:84px;height:70px;background:#1f1f1f;border-radius:0 0 40px 40px}
+.cup .mug::before{content:"";position:absolute;left:6px;top:4px;width:72px;height:18px;border-radius:50%;background:radial-gradient(circle,#f6e3c6 0 25%,#b6773f 26% 100%)}
+.cup .h{position:absolute;right:6px;top:22px;width:28px;height:30px;border:7px solid #1f1f1f;border-radius:50%}
+.cup .steam{position:absolute;left:30px;top:-26px;font-family:Caveat;color:var(--cream);font-size:22px;opacity:.8;animation:float 3s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-6px)}}
+/* phone */
+.phone{width:92px;height:180px;border-radius:18px;background:#111;padding:7px;box-shadow:0 12px 18px rgba(0,0,0,.45);transform:rotate(-6deg)}
+.phone .scr{height:100%;border-radius:12px;background:linear-gradient(160deg,var(--lilac),#f08bb4 50%,var(--lime));display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:16px 8px;align-content:start}
+.phone .scr i{aspect-ratio:1;border-radius:7px;background:rgba(255,255,255,.75)}
+.phone .scr i:nth-child(1){background:#000}.phone .scr i:nth-child(2){background:linear-gradient(45deg,#f9a03f,#d92e7f,#7b3fe4)}.phone .scr i:nth-child(3){background:#e60023}
+/* notebook */
+.book{width:150px;height:190px;background:var(--plum);border-radius:4px 10px 10px 4px;box-shadow:0 12px 18px rgba(0,0,0,.45),inset 10px 0 0 rgba(0,0,0,.25);display:grid;place-items:center;transform:rotate(5deg);color:var(--cream);text-align:center;padding:14px}
+.book span{font-family:Agbalumo;font-size:26px;line-height:1}
+.book small{display:block;font-family:Caveat;font-size:20px;color:var(--lime)}
+/* headphones */
+.phones{width:130px;height:110px;position:relative}
+.phones::before{content:"";position:absolute;left:14px;top:4px;width:102px;height:90px;border:10px solid var(--lime);border-bottom:0;border-radius:60px 60px 0 0}
+.phones i{position:absolute;bottom:4px;width:34px;height:46px;border-radius:12px;background:var(--plum)}
+.phones i:first-child{left:4px}.phones i:last-child{right:4px}
+</style>
+
+<style>
+/* laptop */
+.laptop{width:100%;max-width:720px}
+.lid{background:#1b1b1d;border-radius:18px 18px 6px 6px;padding:14px 14px 18px;box-shadow:0 20px 40px rgba(0,0,0,.45)}
+.screen{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:linear-gradient(170deg,#2b0a20 0%,var(--plum) 35%,#a2421a 75%,#e99a4c 100%);color:#fff}
+.screen::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-38%;height:70%;border-radius:50%;background:radial-gradient(ellipse at top,#3a0f18,#16060c);}
+.sun{position:absolute;left:50%;bottom:20%;width:22%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,#ffe38a,#f6a23c 70%,transparent 72%);opacity:.9}
+.menubar{position:relative;z-index:2;display:flex;gap:14px;align-items:center;padding:4px 10px;background:rgba(0,0,0,.35);font-size:12px;backdrop-filter:blur(6px)}
+.menubar b{margin-right:auto}
+.scribble{position:absolute;z-index:1;left:6%;top:14%;font-family:Caveat;font-size:clamp(20px,3.4vw,32px);color:var(--lime);transform:rotate(-5deg);max-width:55%}
+.folders{position:absolute;z-index:3;right:3%;top:11%;display:grid;grid-template-columns:repeat(2,minmax(0,92px));gap:8px 10px}
+.folder{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;line-height:1.15;text-align:center;padding:5px;border-radius:8px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.folder:hover,.folder:focus-visible{background:rgba(255,255,255,.16)}
+.folder svg{width:46px;height:38px;filter:drop-shadow(0 3px 3px rgba(0,0,0,.3))}
+.widget{position:absolute;z-index:3;left:4%;bottom:8%;width:min(44%,250px);background:rgba(253,236,204,.92);color:var(--ink);border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:center;text-align:left;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+.widget .disc{flex:none;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle,#000 0 10%,var(--lilac) 11% 32%,#111 33%)}
+.playing .widget .disc,.widget.playing .disc{animation:spin 3s linear infinite}
+.widget small{display:block;font-size:11px;opacity:.7}
+.widget strong{font-size:14px;line-height:1.2;display:block}
+.dock{position:absolute;z-index:3;left:50%;bottom:3%;transform:translateX(-50%);display:flex;gap:8px;padding:6px 10px;background:rgba(255,255,255,.22);border-radius:14px;backdrop-filter:blur(6px)}
+.dock a,.dock button{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:11px;font-weight:700;color:#fff}
+.base{height:18px;margin:0 -6%;background:linear-gradient(#cfcfd2,#8e8e93);border-radius:2px 2px 14px 14px;position:relative}
+.base::after{content:"";position:absolute;left:42%;right:42%;top:0;height:6px;background:#a8a8ad;border-radius:0 0 8px 8px}
+.quick{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.quick button,.quick a{background:rgba(0,0,0,.28);color:var(--cream);padding:8px 14px;border-radius:999px;font-size:14px;text-decoration:none;min-height:40px}
+.quick button:hover,.quick a:hover{background:var(--lime);color:var(--ink)}
+@media(max-width:600px){.folders{grid-template-columns:repeat(3,minmax(0,72px));gap:2px 4px;right:2%;top:12%}.folder{font-size:10px;padding:3px}.folder svg{width:34px;height:28px}.widget{display:none}.scribble{display:none}.side .obj{zoom:.72}}
+</style>
+
+  <div class="desk">
+    <div class="stage">
+      <div class="side left">
+        <button class="obj" id="playerBtn" data-open="music" aria-label="Record player: my Afrobeats picks">
+          <div class="player" id="player"><div class="vinyl"></div><div class="arm"></div><div class="knob"></div></div>
+          <span class="tag">spin a record</span>
+        </button>
+        <button class="obj" data-open="contact" aria-label="Coffee: contact me">
+          <div class="cup"><span class="steam">~ ~</span><div class="mug"></div><div class="h"></div></div>
+          <span class="tag">let's grab coffee</span>
+        </button>
+      </div>
+
+      <div class="laptop">
+        <div class="lid">
+          <div class="screen" id="screen">
+            <div class="menubar"><b> Shalom's world</b><span>Finder</span><span>Music</span><span id="clock"></span></div>
+            <div class="sun" aria-hidden="true"></div>
+            <p class="scribble" aria-hidden="true">what's the vibe today? ✦ Lagos ↔ Ottawa</p>
+            <div class="folders" id="folders"></div>
+            <button class="widget" data-open="music" aria-label="Now playing: open my music picks">
+              <span class="disc"></span>
+              <span><small>now playing</small><strong id="np">Asake · Lonely at the Top</strong></span>
+            </button>
+          </div>
+        </div>
+        <div class="base"></div>
+        <nav class="quick" aria-label="Quick links" id="quick"></nav>
+      </div>
+
+      <div class="side right">
+        <button class="obj" data-open="content" aria-label="Phone: see my content">
+          <div class="phone"><div class="scr"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <span class="tag">my content</span>
+        </button>
+        <button class="obj" data-open="resume" aria-label="Notebook: my resume">
+          <div class="book"><div><span>my resume</span><small>tap to open</small></div></div>
+          <span class="tag">the paperwork</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ WINDOWS ============ -->
+<style>
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(30,10,2,.6);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:24px}
+.overlay.on{display:flex}
+.win{display:none;width:min(1000px,100%);max-height:calc(100svh - 48px);overflow:auto;background:var(--brown);border-radius:14px;box-shadow:0 30px 60px rgba(0,0,0,.5);color:var(--cream)}
+.win.on{display:block;animation:pop .22s ease-out}
+@keyframes pop{from{transform:scale(.96);opacity:0}}
+.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px;padding:10px 14px;background:#2b1405;border-bottom:1px solid rgba(255,255,255,.08)}
+.bar .dot{width:13px;height:13px;border-radius:50%;background:#febc2e}.bar .dot:first-child{background:#ff5f57}.bar .dot:nth-child(3){background:#28c840}
+.bar .t{flex:1;text-align:center;font-size:13px;opacity:.8}
+.bar .x{min-width:44px;min-height:36px;border-radius:8px;background:rgba(255,255,255,.1);font-size:14px}
+.bar .x:hover{background:var(--lime);color:var(--ink)}
+.body{padding:30px clamp(18px,4vw,44px) 40px}
+.win.plum{background:var(--plum)}.win.rust{background:var(--rust)}.win.cream{background:var(--cream);color:var(--ink)}
+.win h2{font-size:clamp(36px,5.5vw,56px);color:var(--lilac)}
+.win.cream h2{color:var(--plum)}
+.win .sub{font-style:italic;margin:6px 0 0;opacity:.9}
+.win .role{color:var(--lime);font-weight:700;margin:16px 0 0}
+.win.cream .role{color:var(--rust)}
+.win h3{font-size:28px;color:var(--lime);margin:30px 0 12px}
+.win.cream h3{color:var(--rust)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px;align-items:start}
+ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:10px}
+.stat{background:rgba(0,0,0,.22);border-radius:12px;padding:14px}
+.stat b{display:block;font-family:Agbalumo;font-weight:400;font-size:34px;line-height:1;color:var(--lime)}
+.stat span{font-size:14px}
+.pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
+.pics img,.zoom{width:100%;border-radius:8px;display:block;cursor:zoom-in;box-shadow:0 6px 14px rgba(0,0,0,.3);transition:transform .2s}
+.pics img:hover{transform:scale(1.03) rotate(-1deg)}
+.pics img.ev{aspect-ratio:4/5;object-fit:cover}
+.slot{aspect-ratio:4/5;border:2px dashed rgba(253,236,204,.5);border-radius:8px;display:grid;place-items:center;text-align:center;padding:10px;font-family:Caveat;font-size:21px;opacity:.85}
+.slot.vid{aspect-ratio:9/16}
+.event{background:rgba(0,0,0,.2);border-radius:14px;padding:18px;margin-top:16px}
+.event .when{font-family:Caveat;font-size:26px;color:var(--lime)}
+.event .badge{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;font-size:13px;padding:2px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:700;text-decoration:none;margin:14px 10px 0 0}
+.btn.alt{background:var(--lilac)}
+.btn.ghost{background:transparent;border:2px solid currentColor;color:inherit}
+.np{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px;padding:12px 16px;border-radius:14px;background:rgba(0,0,0,.25)}
+.win.cream .np{background:rgba(93,10,53,.1)}
+.np .disc{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle,#000 0 10%,var(--lilac) 11% 32%,#111 33%);animation:spin 3s linear infinite}
+.np .txt{flex:1;min-width:160px}.np small{display:block;opacity:.75;font-size:12px}
+.np iframe{width:100%;height:80px;border:0;border-radius:12px}
+.np a{font-weight:700}
+.tt{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:16px}
+.tt a{text-decoration:none;text-align:center;font-size:14px}
+.tt a .ph{display:block;border:6px solid #111;border-radius:18px;overflow:hidden;aspect-ratio:9/16;margin-bottom:6px;box-shadow:0 8px 16px rgba(0,0,0,.35);transition:transform .2s}
+.tt a:hover .ph{transform:translateY(-4px) rotate(-2deg)}
+.tt img{width:100%;height:100%;object-fit:cover;display:block}
+.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
+.app{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px 10px;border-radius:16px;background:rgba(0,0,0,.22);text-decoration:none;font-weight:700}
+.app i{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-style:normal;font-size:26px;color:#fff}
+.app:hover{background:rgba(0,0,0,.35)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{background:rgba(0,0,0,.22);padding:4px 12px;border-radius:999px;font-size:14px}
+.me{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:35% 50%;border-radius:14px;box-shadow:0 12px 24px rgba(0,0,0,.35);transform:rotate(-2deg)}
+.songs{display:grid;gap:12px;margin-top:16px}
+.song{display:flex;gap:14px;align-items:center;padding:14px;border-radius:14px;background:rgba(0,0,0,.22)}
+.song .disc{flex:none;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#000 0 10%,var(--c) 11% 32%,#111 33%)}
+.song.on .disc{animation:spin 3s linear infinite}
+.song div{flex:1}.song small{display:block;opacity:.75}
+.song a,.song button.pick{font-weight:700;font-size:14px;background:var(--lime);color:var(--ink);padding:8px 14px;border-radius:999px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.paper{display:block;text-decoration:none;transform:rotate(1.5deg);transition:transform .2s}.paper:hover{transform:rotate(0) scale(1.02)}.paper img{width:100%;display:block;border-radius:4px;box-shadow:0 16px 30px rgba(42,20,5,.35)}.paper span{display:block;text-align:center;font-family:Caveat;font-size:22px;margin-top:8px;color:var(--plum)}
+.mail{font-size:clamp(22px,4vw,34px);font-family:Agbalumo;color:var(--lime);word-break:break-all}
+@media(max-width:600px){.overlay{padding:0}.win{max-height:100svh;height:100svh;border-radius:0}}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 20px 40px rgba(0,0,0,.6)}
+.lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;font-family:Caveat;font-size:22px}
+</style>
+
+<div class="overlay" id="overlay" role="dialog" aria-modal="true">
+
+<!-- ABOUT -->
+<article class="win rust" id="about" aria-label="About me">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">about_me.txt</span><button class="x" data-close>close ✕</button></div>
+  <div class="body grid2">
+    <img class="me zoom" src="assets/me.jpg" alt="Shalom Alaka">
+    <div>
+      <h2>About me</h2>
+      <p>Hi, I'm Shalom! I'm a content creator and marketer splitting my time between Lagos and Ottawa.</p>
+      <p>Music is the soundtrack to everything I do. Afrobeats is on repeat while I edit, I'm at concerts and festivals whenever I can, and I love the culture, the fashion and the trends that come with it.</p>
+      <p>I studied Biomedical and Electrical Engineering at Carleton University, so I love where creativity meets tech. Today I plan campaigns, keep content calendars on track, design graphics in Canva and edit videos in CapCut. My dream is to do all of that behind the scenes of music.</p>
+      <div class="chips"><span>Afrobeats on repeat</span><span>Campaigns</span><span>Content calendars</span><span>Canva</span><span>CapCut</span><span>Fashion</span></div>
+      <a class="btn" href="#itoju">See my work →</a><a class="btn alt" href="#resume">My resume</a>
+    </div>
+  </div>
+</article>
+
+<!-- ITOJU -->
+<article class="win plum" id="itoju" aria-label="Work for Itoju">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">Itoju Mentoring</span><button class="x" data-close>close ✕</button></div>
+  <div class="body">
+    <h2>Work for Itoju!</h2>
+    <p class="sub">A non-profit that mentors international and Black students across Ontario.</p>
+    <p class="role">Digital Communications &amp; Strategy Associate · May 2025 – Present · Remote · <a href="https://www.instagram.com/itojumentoring/">@itojumentoring</a></p>
+
+    <h3>Our events</h3>
+    <div class="event">
+      <p class="when">End-of-year social · July 2025 <span class="badge">Sold out</span></p>
+      <p>Our end-of-year celebration for the Itoju community. I ran the online campaign and designed the invitations, then welcomed guests and checked tickets on the night. It sold out through online advertising alone.</p>
+      <div class="pics">
+        <img class="ev" src="assets/event-2025-1.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025">
+        <img class="ev" src="assets/event-2025-2.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025">
+        <img class="ev" src="assets/event-2025-3.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025">
+      </div>
+    </div>
+    <div class="event">
+      <p class="when">End-of-year social · July 2026 <span class="badge">Sold out again</span></p>
+      <p>Back to back! I ran the campaign and invitations again and was at the door welcoming everyone in. Attendance doubled from the year before.</p>
+      <div class="pics">
+        <img class="ev" src="assets/event-2026-1.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026">
+        <img class="ev" src="assets/event-2026-2.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026">
+        <img class="ev" src="assets/event-2026-3.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026">
+        <div class="slot">event recap edit<br>(CapCut)<br>coming soon</div>
+      </div>
+    </div>
+
+    <h3>Campaigns &amp; content</h3>
+    <div class="grid2">
+      <div class="pics">
+        <img src="assets/itoju-mentors.jpg" alt="Call for mentors and mentees flyer" data-cap="Call for Mentors &amp; Mentees campaign">
+        <img src="assets/itoju-openmic.jpg" alt="Itoju Social literary open mic flyer" data-cap="Itoju Social: open mic &amp; book swap">
+        <img src="assets/itoju-strength.jpg" alt="Itoju Social strength training flyer" data-cap="Itoju Social: strength training">
+        <img src="assets/itoju-misan.jpg" alt="Itoju and Misan by Bamboo partnership announcement" data-cap="Partnership announcement: Itoju × Misan by Bamboo">
+      </div>
+      <div>
+        <p><b>What I do</b></p>
+        <ul class="tick">
+          <li>Create social media content: Canva graphics and CapCut edits, usually with a one-day turnaround</li>
+          <li>Plan and run campaigns for our mentoring programmes</li>
+          <li>Manage our content calendar on Monday.com, tracking every post from idea to approval to posting</li>
+          <li>Run online advertising for our community events</li>
+          <li>Track results and write monthly reports that shape the next campaign</li>
+        </ul>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2</b><span>end-of-year events sold out back to back</span></div>
+      <div class="stat"><b>12 / 12</b><span>mentoring relationships: campaign target reached</span></div>
+      <div class="stat"><b>18,400+</b><span>monthly views across platforms</span></div>
+      <div class="stat"><b>200 → 500+</b><span>Instagram followers</span></div>
+    </div>
+    <div class="np" data-track="itoju"></div>
+  </div>
+</article>
+
+<!-- DEBBY -->
+<article class="win cream" id="debby" aria-label="Debby Our Marketing Genius">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">@debbyourmarketinggenius</span><button class="x" data-close>close ✕</button></div>
+  <div class="body">
+    <h2>Previous work!</h2>
+    <p class="sub">@debbyourmarketinggenius: a personal brand and marketing blog covering brand campaigns, trends and digital content.</p>
+    <p class="role">Content Calendar &amp; Design Support</p>
+    <div class="grid2" style="margin-top:20px">
+      <div class="pics">
+        <img src="assets/debby-ooh.jpg" alt="Marketing Roundup OOH edition carousel" data-cap="Marketing Roundup (OOH edition)">
+        <img src="assets/debby-march.jpg" alt="March Marketing Roundup carousel" data-cap="March Marketing Roundup">
+        <img src="assets/debby-feb.jpg" alt="February Marketing Roundup carousel" data-cap="February Marketing Roundup">
+        <img src="assets/debby-podcasts.jpg" alt="3 marketing podcasts carousel" data-cap="3 Marketing Podcasts I Listen To">
+        <img src="assets/debby-trends.jpg" alt="Marketing trends of 2024 carousel" data-cap="Marketing Trends That Defined 2024">
+        <img src="assets/debby-intro.jpg" alt="It's Debby Our Marketing Genius intro post" data-cap="Brand intro post">
+      </div>
+      <div>
+        <ul class="tick">
+          <li>Managed the content calendar for the brand, keeping posts organised and on schedule</li>
+          <li>Designed Instagram carousels in Canva from the founder's copy and briefs</li>
+          <li>Turned written ideas into clear, scroll-stopping slides</li>
+          <li>Designed the recurring monthly Marketing Roundup series, so every edition felt familiar but fresh</li>
+          <li>Took feedback and adjusted designs to match the founder's creative direction</li>
+        </ul>
+        <a class="btn ghost" href="https://www.instagram.com/debbyourmarketinggenius/">See the page on Instagram</a>
+      </div>
+    </div>
+    <div class="np" data-track="debby"></div>
+  </div>
+</article>
+
+<!-- PERSONAL -->
+<article class="win" id="personal" aria-label="Personal work">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">personal_work</span><button class="x" data-close>close ✕</button></div>
+  <div class="body">
+    <h2>Personal work!</h2>
+    <p class="sub">Fashion and lifestyle content creator sharing outfits, styling and everyday life.</p>
+    <div class="grid2" style="margin-top:22px">
+      <div class="tt">
+        <a href="https://vt.tiktok.com/ZSsm5Uqjn/"><span class="ph"><img src="assets/tt-styling.jpg" alt=""></span>Try on &amp; styling</a>
+        <a href="https://vt.tiktok.com/ZSsmPWXXo/"><span class="ph"><img src="assets/tt-fits.jpg" alt=""></span>Fittings &amp; product picks</a>
+        <a href="https://vt.tiktok.com/ZSsmP9ygu/"><span class="ph"><img src="assets/tt-tryon.jpg" alt=""></span>Try on</a>
+        <a href="https://vt.tiktok.com/ZSsmPKxru/"><span class="ph"><img src="assets/tt-imani.jpg" alt=""></span>Imani Vintage London pop-up vlog</a>
+      </div>
+      <div>
+        <p><b>My content includes</b></p>
+        <ul class="tick">
+          <li>Outfit of the day videos, styling pieces for different occasions</li>
+          <li>Get-ready-with-me videos covering outfits, makeup and hair</li>
+          <li>Travel vlogs and lifestyle content</li>
+          <li>Filming, editing and styling everything myself, start to finish</li>
+        </ul>
+        <p style="margin-top:18px"><b>What I bring</b></p>
+        <ul class="tick">
+          <li>A strong eye for putting outfits together and following trends</li>
+          <li>Comfortable on camera and confident talking to an audience</li>
+          <li>Content that feels natural and relatable</li>
+        </ul>
+        <a class="btn" href="https://www.tiktok.com/@_shalom_aa">@_shalom_aa on TikTok</a><a class="btn alt" href="https://www.instagram.com/shalom_aa">Instagram</a>
+      </div>
+    </div>
+    <div class="np" data-track="personal"></div>
+  </div>
+</article>
+
+<!-- PINTEREST -->
+<article class="win rust" id="pinterest" aria-label="Pinterest">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">Pinterest</span><button class="x" data-close>close ✕</button></div>
+  <div class="body">
+    <h2>Pinterest</h2>
+    <div class="grid2" style="margin-top:20px">
+      <div class="grid2" style="grid-template-columns:120px 1fr;gap:18px">
+        <img class="zoom" src="assets/pin-cga.jpg" alt="Cool Girl Aesthetics Pinterest profile" data-cap="Cool Girl Aesthetics">
+        <div>
+          <h3 style="margin-top:0">Cool Girl Aesthetics</h3>
+          <div class="stat"><b>721K</b><span>monthly views</span></div>
+          <p>A visual moodboard curating inspiration for women's beauty, fashion, style and makeup. I curate pins and boards around trending looks and spot trends early.</p>
+          <a class="btn" href="https://pin.it/1LVdZQe">Visit the page</a>
+        </div>
+      </div>
+      <div class="grid2" style="grid-template-columns:120px 1fr;gap:18px">
+        <img class="zoom" src="assets/pin-personal.jpg" alt="Personal Pinterest boards" data-cap="My personal Pinterest">
+        <div>
+          <h3 style="margin-top:0">My personal page</h3>
+          <div class="stat"><b>239K</b><span>monthly views</span></div>
+          <p>Where I share my own outfits, makeup and hair, plus moodboards I build to plan my looks and content before I film.</p>
+          <a class="btn alt" href="https://pin.it/1zfOtwI9h">Visit my page</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</article>
+
+<!-- CONTENT (phone) -->
+<article class="win plum" id="content" aria-label="My content">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">my phone</span><button class="x" data-close>close ✕</button></div>
+  <div class="body">
+    <h2>See my content</h2>
+    <p class="sub">Tap an app to go straight to my page.</p>
+    <div class="apps">
+      <a class="app" href="https://www.tiktok.com/@_shalom_aa"><i style="background:#000">♪</i>TikTok<br><small>@_shalom_aa</small></a>
+      <a class="app" href="https://www.instagram.com/shalom_aa"><i style="background:linear-gradient(45deg,#f9a03f,#d92e7f,#7b3fe4)">◎</i>Instagram<br><small>@shalom_aa</small></a>
+      <a class="app" href="https://pin.it/1LVdZQe"><i style="background:#e60023">P</i>Pinterest<br><small>Cool Girl Aesthetics</small></a>
+      <a class="app" href="#personal"><i style="background:var(--lime);color:var(--ink)">★</i>Highlights<br><small>my favourite videos</small></a>
+    </div>
+  </div>
+</article>
+
+<!-- RESUME -->
+<article class="win cream" id="resume" aria-label="Resume">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">Shalom_Alaka_Resume.pdf</span><button class="x" data-close>close ✕</button></div>
+  <div class="body grid2">
+    <div>
+      <h2>My resume</h2>
+      <p class="sub">The one-page version of everything on this desk.</p>
+      <ul class="tick">
+        <li>Digital Communications &amp; Strategy Associate, Itoju Mentoring (2025 – present)</li>
+        <li>Content Calendar &amp; Design Support, @debbyourmarketinggenius</li>
+        <li>Fashion &amp; lifestyle content creator, TikTok and Substack</li>
+        <li>B.Eng. Biomedical and Electrical Engineering, Carleton University (2026)</li>
+      </ul>
+      <a class="btn" href="assets/Shalom_Alaka_Resume.pdf">Open my resume (PDF)</a>
+      <h3>Tools I use every day</h3>
+      <div class="chips" style="color:var(--ink)"><span style="background:rgba(93,10,53,.1)">Google Workspace</span><span style="background:rgba(93,10,53,.1)">Monday.com</span><span style="background:rgba(93,10,53,.1)">Canva</span><span style="background:rgba(93,10,53,.1)">CapCut</span><span style="background:rgba(93,10,53,.1)">Mailchimp</span><span style="background:rgba(93,10,53,.1)">Substack</span><span style="background:rgba(93,10,53,.1)">ChatGPT &amp; Claude</span><span style="background:rgba(93,10,53,.1)">WhatsApp</span><span style="background:rgba(93,10,53,.1)">Python</span></div>
+    </div>
+    <a class="paper" href="assets/Shalom_Alaka_Resume.pdf" aria-label="Open my resume as a PDF"><img src="assets/resume.jpg" alt="Shalom Alaka's one-page resume"><span>tap to open the PDF ↗</span></a>
+  </div>
+</article>
+
+<!-- MUSIC -->
+<article class="win" id="music" aria-label="My music picks">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">Music</span><button class="x" data-close>close ✕</button></div>
+  <div class="body">
+    <h2>On my record player</h2>
+    <p class="sub">Every part of this portfolio has its own soundtrack. Pick one to set the vibe.</p>
+    <div class="songs" id="songs"></div>
+  </div>
+</article>
+
+<!-- CONTACT -->
+<article class="win plum" id="contact" aria-label="Contact me">
+  <div class="bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="t">new message</span><button class="x" data-close>close ✕</button></div>
+  <div class="body">
+    <h2>Let's grab a coffee</h2>
+    <p class="sub">Or a chat about your next campaign, release or event.</p>
+    <p class="mail" style="margin-top:22px">alakashalom@gmail.com</p>
+    <a class="btn" href="mailto:alakashalom@gmail.com">Email me</a><button class="btn alt" id="copy">Copy my email</button>
+    <p style="margin-top:20px">Based in Lagos, NG and Ottawa, ON · <a href="https://www.tiktok.com/@_shalom_aa">TikTok</a> · <a href="https://www.instagram.com/shalom_aa">Instagram</a></p>
+  </div>
+</article>
+</div>
+
+<div class="lb" id="lb"><img alt=""><p></p></div>
+
+<style>
+footer{background:#2b1405;text-align:center;padding:22px 16px;font-size:14px}
+footer .hand{font-size:22px;color:var(--lilac)}
+</style>
+<footer><p class="hand">made with love, Canva brain and Afrobeats on repeat</p><p>© Shalom Alaka · <a href="mailto:alakashalom@gmail.com">alakashalom@gmail.com</a></p></footer>
+
+<script>
+{
+/* ===== Your songs =====
+   To play songs right on the page: open the song in Spotify → Share → Copy Song Link,
+   and paste it as "spotify" below. Until then, each song links to Spotify. */
+const TRACKS = {
+  itoju:    {artist:"Asake", song:"Lonely at the Top", label:"Itoju Mentoring", color:"#e6f06a", spotify:""},
+  debby:    {artist:"Davido", song:"Unavailable", label:"@debbyourmarketinggenius", color:"#c98bf2", spotify:""},
+  personal: {artist:"Tems", song:"Free Mind", label:"My personal work", color:"#f08bb4", spotify:""}
+};
+const FOLDERS = [
+  ["about","About me"],["itoju","Itoju Mentoring"],["debby","Debby Our Marketing"],
+  ["personal","Personal work"],["pinterest","Pinterest"],["resume","My resume"],["contact","Contact"]
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const folderSvg = c => `<svg viewBox="0 0 46 38" aria-hidden="true"><path d="M2 6a4 4 0 0 1 4-4h12l4 5h18a4 4 0 0 1 4 4v21a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="${c}"/><path d="M2 12h42v20a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4z" fill="${c}" opacity=".85"/></svg>`;
+const cols = {about:"#f08bb4",itoju:"#e6f06a",debby:"#c98bf2",personal:"#f6a23c",pinterest:"#e8455c",resume:"#fdeccc",contact:"#8fd3ff"};
+document.getElementById("folders").innerHTML = FOLDERS.map(([id,n]) => `<button class="folder" data-open="${id}">${folderSvg(cols[id])}<span>${n}</span></button>`).join("");
+document.getElementById("quick").innerHTML = FOLDERS.map(([id,n]) => `<button data-open="${id}">${n}</button>`).join("") + `<button data-open="content">My content</button>`;
+
+const searchUrl = t => "https://open.spotify.com/search/" + encodeURIComponent(t.artist + " " + t.song);
+const trackId = u => (String(u).match(/track\/([A-Za-z0-9]+)/) || [])[1];
+for (const el of document.querySelectorAll(".np[data-track]")) {
+  const t = TRACKS[el.dataset.track], id = trackId(t.spotify);
+  el.innerHTML = id
+    ? `<div class="txt"><small>soundtrack for this page</small><b>${esc(t.artist)} · ${esc(t.song)}</b></div><iframe src="https://open.spotify.com/embed/track/${id}?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media" loading="lazy" title="${esc(t.song)} on Spotify"></iframe>`
+    : `<span class="disc"></span><div class="txt"><small>soundtrack for this page</small><b>${esc(t.artist)} · ${esc(t.song)}</b></div><a class="btn" style="margin:0" href="${searchUrl(t)}">Play on Spotify ↗</a>`;
+}
+document.getElementById("songs").innerHTML = Object.entries(TRACKS).map(([k,t]) =>
+  `<div class="song" style="--c:${t.color}"><span class="disc"></span><div><b>${esc(t.artist)} · ${esc(t.song)}</b><small>the soundtrack for ${esc(t.label)}</small></div><button class="pick" data-pick="${k}">Set the vibe</button><a href="${t.spotify ? esc(t.spotify) : searchUrl(t)}">Spotify ↗</a></div>`).join("");
+
+/* now playing + record player */
+const player = document.getElementById("player"), np = document.getElementById("np");
+function setVibe(k){
+  const t = TRACKS[k];
+  np.textContent = t.artist + " · " + t.song;
+  player.classList.add("playing");
+  document.getElementById("screen").classList.add("playing");
+  for (const s of document.querySelectorAll(".song")) s.classList.toggle("on", s.querySelector("[data-pick]").dataset.pick === k);
+}
+
+/* windows */
+const ov = document.getElementById("overlay");
+const ids = new Set([...document.querySelectorAll(".win")].map(w => w.id));
+let last = null;
+function show(id){
+  for (const w of document.querySelectorAll(".win")) w.classList.toggle("on", w.id === id);
+  ov.classList.toggle("on", !!id);
+  document.body.style.overflow = id ? "hidden" : "";
+  if (id){ const w = document.getElementById(id); w.scrollTop = 0; w.querySelector(".x").focus({preventScroll:true});
+    if (TRACKS[id]) setVibe(id); }
+  else if (last) last.focus({preventScroll:true});
+}
+function route(){ const h = location.hash.slice(1); show(ids.has(h) ? h : null); }
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-open]");
+  if (o){ last = o; if (location.hash === "#" + o.dataset.open) route(); else location.hash = o.dataset.open; return; }
+  if (e.target.closest("[data-close]") || e.target === ov){ history.replaceState(null, "", location.pathname + location.search); show(null); return; }
+  const p = e.target.closest("[data-pick]"); if (p){ setVibe(p.dataset.pick); return; }
+  const img = e.target.closest(".pics img, img.zoom");
+  if (img){ const lb = document.getElementById("lb"); lb.querySelector("img").src = img.src; lb.querySelector("img").alt = img.alt; lb.querySelector("p").textContent = img.dataset.cap ? img.dataset.cap.replace(/&amp;/g,"&") : ""; lb.classList.add("on"); return; }
+  if (e.target.closest("#lb")) document.getElementById("lb").classList.remove("on");
+});
+document.addEventListener("keydown", e => {
+  if (e.key !== "Escape") return;
+  const lb = document.getElementById("lb");
+  if (lb.classList.contains("on")) lb.classList.remove("on");
+  else if (ov.classList.contains("on")){ history.replaceState(null, "", location.pathname + location.search); show(null); }
+});
+addEventListener("hashchange", route);
+route();
+
+document.getElementById("copy").addEventListener("click", async e => {
+  try { await navigator.clipboard.writeText("alakashalom@gmail.com"); e.target.textContent = "Copied!"; }
+  catch { e.target.textContent = "alakashalom@gmail.com"; }
+});
+
+/* clock */
+const clock = document.getElementById("clock");
+const tick = () => clock.textContent = new Date().toLocaleString([], {weekday:"short", hour:"2-digit", minute:"2-digit"});
+tick(); setInterval(tick, 30000);
+}
+</script>
+</body>
+</html>
