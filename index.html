@@ -19,10 +19,15 @@ a{color:inherit}
 .hand{font-family:Caveat,cursive}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 button:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+.mbtn{position:fixed;top:14px;right:14px;z-index:90;display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 16px 8px 10px;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:700;font-size:14px;box-shadow:0 6px 16px rgba(0,0,0,.35)}
+.mbtn .ico{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--ink);color:var(--lime);font-size:12px}
+.mbtn.on{background:var(--lilac)}
+@media(max-width:600px){.mbtn{top:auto;bottom:14px;right:14px}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<button class="mbtn" id="mbtn" aria-pressed="false"><span class="ico">▶</span><span class="lbl">Play music</span></button>
 
 <!-- ============ THE ROOM ============ -->
 <style>
@@ -558,16 +563,19 @@ function setVibe(k){
 }
 
 /* music: Spotify's official embed player, started when a page opens */
-let api = null; const ctrls = {};
+let api = null; const ctrls = {}; let cur = null;
+const mbtn = document.getElementById("mbtn");
+function showBtn(on){ mbtn.classList.toggle("on", on); mbtn.setAttribute("aria-pressed", on); mbtn.querySelector(".ico").textContent = on ? "❚❚" : "▶"; mbtn.querySelector(".lbl").textContent = on ? "Pause music" : "Play music"; }
 function makeCtrl(k){
   const id = trackId(TRACKS[k].spotify), el = document.getElementById("spot-" + k);
   if (!api || !id || !el || ctrls[k]) return;
   ctrls[k] = "loading";
-  api.createController(el, {uri: "spotify:track:" + id, width: "100%", height: 80}, c => { ctrls[k] = c; });
+  api.createController(el, {uri: "spotify:track:" + id, width: "100%", height: 80}, c => { ctrls[k] = c; c.addListener("playback_update", e => { if (k === cur) showBtn(!e.data.isPaused); }); });
 }
 window.onSpotifyIframeApiReady = a => { api = a; for (const k in TRACKS) makeCtrl(k); };
-function pauseSongs(except){ for (const k in ctrls) if (k !== except && ctrls[k] && ctrls[k].pause) ctrls[k].pause(); }
+function pauseSongs(except){ for (const k in ctrls) if (k !== except && ctrls[k] && ctrls[k].pause) ctrls[k].pause(); if (except === null) showBtn(false); }
 function playSong(k){
+  cur = k; showBtn(true);
   pauseSongs(k);
   const c = ctrls[k];
   if (c && c.play) { try { c.play(); } catch {} return; }
@@ -575,6 +583,12 @@ function playSong(k){
   let n = 0; const wait = setInterval(() => { const d = ctrls[k]; n++;
     if (d && d.play){ clearInterval(wait); try { d.play(); } catch {} } else if (n > 30) clearInterval(wait); }, 200);
 }
+
+mbtn.addEventListener("click", () => {
+  if (mbtn.classList.contains("on")) { pauseSongs(null); return; }
+  if (!cur) cur = "itoju";
+  setVibe(cur);
+});
 
 /* TikTok previews: play silently, tap for sound */
 function muteAll(except){ for (const c of document.querySelectorAll(".ttc")) if (c !== except){ c.classList.remove("on"); c.querySelector("video").muted = true; } }
