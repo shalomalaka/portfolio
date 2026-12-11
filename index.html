@@ -31,22 +31,22 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offse
 .window-light{position:absolute;left:-60px;top:40px;width:260px;height:420px;background:linear-gradient(160deg,rgba(255,230,170,.35),rgba(255,230,170,0) 70%);transform:skewX(-12deg);pointer-events:none}
 .top{position:relative;width:min(1180px,100%);display:flex;justify-content:space-between;align-items:flex-start;gap:20px;z-index:2}
 .shelf{display:flex;flex-direction:column;align-items:flex-start}
-.jars{display:flex;gap:12px;align-items:flex-end;padding:0 14px}
+.jars{display:flex;gap:8px;align-items:flex-end;padding:0 14px}
 .rec{position:relative;padding-top:22px;transform:rotate(var(--r,0deg))}
-.rec::before{content:"";position:absolute;left:8px;top:0;width:60px;height:60px;border-radius:50%;background:radial-gradient(circle,#222 0 12%,var(--c,#c98bf2) 13% 26%,#111 27% 100%)}
-.sleeve{position:relative;width:84px;height:76px;border-radius:6px;background:var(--cream);color:var(--ink);display:grid;place-items:center;box-shadow:0 6px 14px rgba(0,0,0,.35);font-size:25px;font-weight:700}
+.rec::before{content:"";position:absolute;left:6px;top:2px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle,#222 0 12%,var(--c,#c98bf2) 13% 26%,#111 27% 100%)}
+.sleeve{position:relative;width:64px;height:58px;border-radius:6px;background:var(--cream);color:var(--ink);display:grid;place-items:center;box-shadow:0 6px 14px rgba(0,0,0,.35);font-size:20px;font-weight:700}
 .plank{height:16px;width:100%;margin-top:-2px;background:linear-gradient(var(--wood),var(--wood2));border-radius:3px;box-shadow:0 8px 12px rgba(0,0,0,.35)}
-.intro{margin-top:18px;max-width:520px}
-.intro h1{font-size:clamp(38px,6vw,64px);color:var(--lilac)}
-.intro p{margin:8px 0 0;font-size:17px;color:var(--cream)}
-.intro .hint{font-size:24px;color:var(--lime);margin-top:6px}
-.board{width:min(330px,34vw);background:#2b1a0e;border:12px solid var(--wood);border-radius:6px;padding:14px;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;box-shadow:0 12px 24px rgba(0,0,0,.4)}
-.note{overflow-wrap:anywhere;background:var(--cream);color:var(--ink);padding:10px 10px 12px;font-size:20px;line-height:1.1;transform:rotate(var(--r,0deg));box-shadow:0 4px 8px rgba(0,0,0,.35);text-align:left;position:relative;min-height:74px}
+.intro{margin-top:18px;max-width:640px}
+.intro h1{font-size:clamp(48px,8vw,92px);color:var(--lilac)}
+.intro p{margin:10px 0 0;font-size:clamp(18px,2vw,21px);color:var(--cream)}
+.intro .hint{font-size:28px;color:var(--lime);margin-top:6px}
+.board{width:min(260px,30vw);background:#2b1a0e;border:9px solid var(--wood);border-radius:6px;padding:10px;display:grid;grid-template-columns:repeat(2,1fr);gap:8px;box-shadow:0 12px 24px rgba(0,0,0,.4)}
+.note{overflow-wrap:anywhere;background:var(--cream);color:var(--ink);padding:8px 8px 10px;font-size:16px;line-height:1.1;transform:rotate(var(--r,0deg));box-shadow:0 4px 8px rgba(0,0,0,.35);text-align:left;position:relative;min-height:58px}
 .note::before{content:"";position:absolute;top:-6px;left:50%;width:12px;height:12px;border-radius:50%;background:var(--c,#e64);box-shadow:0 2px 2px rgba(0,0,0,.4)}
-.note small{display:block;font-family:"DM Sans";font-size:12px;margin-top:4px;opacity:.75}
+.note small{display:block;font-family:"DM Sans";font-size:11px;margin-top:4px;opacity:.75}
 .note.l{background:var(--lime)}.note.p{background:var(--lilac)}
 .note:hover{transform:rotate(0) scale(1.05)}
-@media(max-width:860px){.top{flex-direction:column;align-items:stretch}.board{width:100%;grid-template-columns:repeat(4,1fr)}.note{font-size:18px}}
+@media(max-width:860px){.top{flex-direction:column;align-items:stretch}.board{width:100%;grid-template-columns:repeat(4,1fr)}.note{font-size:16px}}
 @media(max-width:520px){.board{grid-template-columns:repeat(2,1fr)}.jars{gap:8px}.sleeve{width:62px;height:62px;font-size:21px}.rec::before{width:48px;height:48px}}
 </style>
 
@@ -169,7 +169,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offse
           <div class="screen" id="screen">
             <div class="menubar"><b> Shalom's world</b><span>Finder</span><span>Music</span><span id="clock"></span></div>
             <div class="sun" aria-hidden="true"></div>
-            <p class="scribble" aria-hidden="true">what's the vibe today? ✦ Lagos ↔ Ottawa</p>
+            <p class="scribble" aria-hidden="true">what's the vibe today? ✦</p>
             <div class="folders" id="folders"></div>
             <button class="widget" data-open="music" aria-label="Now playing: open my music picks">
               <span class="disc"></span>
@@ -225,7 +225,13 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
 .pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:12px}
 .pics img,.zoom{width:100%;border-radius:8px;display:block;cursor:zoom-in;box-shadow:0 6px 14px rgba(0,0,0,.3);transition:transform .2s}
 .pics img:hover{transform:scale(1.03) rotate(-1deg)}
-.pics img.ev{aspect-ratio:4/5;object-fit:cover}
+.wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:20px;padding:10px 4px 18px}
+.pol{margin:0;background:#fffaf0;padding:8px 8px 6px;border-radius:3px;box-shadow:0 10px 20px rgba(0,0,0,.4);transform:rotate(var(--r));transition:transform .25s,box-shadow .25s;position:relative;z-index:1;cursor:zoom-in}
+.pol img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.pol video{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#111}
+.vidpol{cursor:pointer}.vidpol .snd{left:auto;right:14px;top:auto;bottom:52px}.vidpol.on .snd{background:var(--lime);color:var(--ink)}
+.pol figcaption{text-align:center;font-family:Caveat;font-size:19px;line-height:1.1;color:var(--ink);padding-top:6px;min-height:28px}
+@media(hover:hover){.pol:hover{transform:rotate(0) scale(1.45);z-index:5;box-shadow:0 24px 40px rgba(0,0,0,.55)}}
 .slot{aspect-ratio:4/5;border:2px dashed rgba(253,236,204,.5);border-radius:8px;display:grid;place-items:center;text-align:center;padding:10px;font-family:Caveat;font-size:21px;opacity:.85}
 .slot.vid{aspect-ratio:9/16}
 .event{background:rgba(0,0,0,.2);border-radius:14px;padding:18px;margin-top:16px}
@@ -238,13 +244,17 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
 .win.cream .np{background:rgba(93,10,53,.1)}
 .np .disc{width:44px;height:44px;border-radius:50%;background:radial-gradient(circle,#000 0 10%,var(--lilac) 11% 32%,#111 33%);animation:spin 3s linear infinite}
 .np .txt{flex:1;min-width:160px}.np small{display:block;opacity:.75;font-size:12px}
-.np iframe{width:100%;height:80px;border:0;border-radius:12px}
+.np .spot{flex:1 1 100%;min-height:0}.np iframe{width:100%;border:0;border-radius:12px;display:block}
 .np a{font-weight:700}
-.tt{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:16px}
-.tt a{text-decoration:none;text-align:center;font-size:14px}
-.tt a .ph{display:block;border:6px solid #111;border-radius:18px;overflow:hidden;aspect-ratio:9/16;margin-bottom:6px;box-shadow:0 8px 16px rgba(0,0,0,.35);transition:transform .2s}
-.tt a:hover .ph{transform:translateY(-4px) rotate(-2deg)}
-.tt img{width:100%;height:100%;object-fit:cover;display:block}
+.tt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ttc{text-align:center;font-size:14px;cursor:pointer}
+.ttc .ph{position:relative;display:block;border:6px solid #111;border-radius:18px;overflow:hidden;aspect-ratio:9/16;margin-bottom:6px;box-shadow:0 8px 16px rgba(0,0,0,.35);transition:transform .2s}
+.ttc:hover .ph{transform:translateY(-4px) rotate(-2deg)}
+.tt video{width:100%;height:100%;object-fit:cover;display:block;background:#111}
+.snd{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:3px 8px;border-radius:999px}
+.ttc.on .snd{background:var(--lime);color:var(--ink)}
+.go{display:none;position:absolute;left:8px;right:8px;bottom:10px;justify-content:center;background:var(--lime);color:var(--ink);font-weight:700;font-size:13px;padding:9px 6px;border-radius:999px;text-decoration:none}
+.ttc.on .go{display:flex}
 .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
 .app{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px 10px;border-radius:16px;background:rgba(0,0,0,.22);text-decoration:none;font-weight:700}
 .app i{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;font-style:normal;font-size:26px;color:#fff}
@@ -259,6 +269,7 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
 .song div{flex:1}.song small{display:block;opacity:.75}
 .song a,.song button.pick{font-weight:700;font-size:14px;background:var(--lime);color:var(--ink);padding:8px 14px;border-radius:999px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
 .paper{display:block;text-decoration:none;transform:rotate(1.5deg);transition:transform .2s}.paper:hover{transform:rotate(0) scale(1.02)}.paper img{width:100%;display:block;border-radius:4px;box-shadow:0 16px 30px rgba(42,20,5,.35)}.paper span{display:block;text-align:center;font-family:Caveat;font-size:22px;margin-top:8px;color:var(--plum)}
+.avail{display:inline-block;background:var(--lime);color:var(--ink);font-weight:700;padding:6px 14px;border-radius:999px;margin-top:6px}
 .mail{font-size:clamp(22px,4vw,34px);font-family:Agbalumo;color:var(--lime);word-break:break-all}
 @media(max-width:600px){.overlay{padding:0}.win{max-height:100svh;height:100svh;border-radius:0}}
 /* lightbox */
@@ -277,9 +288,10 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
     <img class="me zoom" src="assets/me.jpg" alt="Shalom Alaka">
     <div>
       <h2>About me</h2>
-      <p>Hi, I'm Shalom! I'm a content creator and marketer splitting my time between Lagos and Ottawa.</p>
-      <p>Music is the soundtrack to everything I do. Afrobeats is on repeat while I edit, I'm at concerts and festivals whenever I can, and I love the culture, the fashion and the trends that come with it.</p>
-      <p>I studied Biomedical and Electrical Engineering at Carleton University, so I love where creativity meets tech. Today I plan campaigns, keep content calendars on track, design graphics in Canva and edit videos in CapCut. My dream is to do all of that behind the scenes of music.</p>
+      <p>Hi, I'm Shalom! I'm a recent engineering graduate (Biomedical &amp; Electrical, Carleton University) with a strong interest in music and digital marketing.</p>
+      <p>I work as the Digital Communications &amp; Strategy Associate at Itoju Mentoring, where I plan campaigns, manage our content calendar and create the graphics and videos behind our sold-out events. I also create fashion and lifestyle content on TikTok.</p>
+      <p>Afrobeats is always on repeat, whether I'm editing, planning a post or heading to a concert. Learning the behind-the-scenes of music marketing and the industry has always been a dream of mine.</p>
+      <p class="avail">Available throughout December &amp; January</p>
       <div class="chips"><span>Afrobeats on repeat</span><span>Campaigns</span><span>Content calendars</span><span>Canva</span><span>CapCut</span><span>Fashion</span></div>
       <a class="btn" href="#itoju">See my work →</a><a class="btn alt" href="#resume">My resume</a>
     </div>
@@ -298,20 +310,21 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
     <div class="event">
       <p class="when">End-of-year social · July 2025 <span class="badge">Sold out</span></p>
       <p>Our end-of-year celebration for the Itoju community. I ran the online campaign and designed the invitations, then welcomed guests and checked tickets on the night. It sold out through online advertising alone.</p>
-      <div class="pics">
-        <img class="ev" src="assets/event-2025-1.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025">
-        <img class="ev" src="assets/event-2025-2.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025">
-        <img class="ev" src="assets/event-2025-3.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025">
+      <div class="wall">
+        <figure class="pol" style="--r:-4deg"><img class="zoomable" src="assets/event-2025-1.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025"><figcaption>ice breaker time</figcaption></figure>
+        <figure class="pol" style="--r:3deg"><img class="zoomable" src="assets/event-2025-2.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025"><figcaption>meeting the community</figcaption></figure>
+        <figure class="pol" style="--r:-2deg"><img class="zoomable" src="assets/event-2025-3.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025"><figcaption>the girls ♡</figcaption></figure>
+        <figure class="pol" style="--r:4deg"><img class="zoomable" src="assets/event-2025-4.jpg" alt="Itoju end-of-year social, July 2025" data-cap="Itoju end-of-year social, July 2025"><figcaption>games games games</figcaption></figure>
       </div>
     </div>
     <div class="event">
       <p class="when">End-of-year social · July 2026 <span class="badge">Sold out again</span></p>
       <p>Back to back! I ran the campaign and invitations again and was at the door welcoming everyone in. Attendance doubled from the year before.</p>
-      <div class="pics">
-        <img class="ev" src="assets/event-2026-1.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026">
-        <img class="ev" src="assets/event-2026-2.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026">
-        <img class="ev" src="assets/event-2026-3.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026">
-        <div class="slot">event recap edit<br>(CapCut)<br>coming soon</div>
+      <div class="wall">
+        <figure class="pol" style="--r:-4deg"><img class="zoomable" src="assets/event-2026-1.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026"><figcaption>photo booth fun</figcaption></figure>
+        <figure class="pol" style="--r:3deg"><img class="zoomable" src="assets/event-2026-2.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026"><figcaption>so many conversations</figcaption></figure>
+        <figure class="pol" style="--r:-2deg"><img class="zoomable" src="assets/event-2026-3.jpg" alt="Itoju end-of-year social, July 2026" data-cap="Itoju end-of-year social, July 2026"><figcaption>meeting mentors &amp; mentees</figcaption></figure>
+        <figure class="pol vidpol" style="--r:4deg"><video src="assets/event-2026-recap.mp4" poster="assets/event-2026-recap.jpg" muted loop playsinline preload="metadata" aria-label="Faces at the social: recap edit made in CapCut"></video><span class="snd">tap for sound</span><figcaption>faces at the social · my CapCut edit</figcaption></figure>
       </div>
     </div>
 
@@ -383,10 +396,9 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
     <p class="sub">Fashion and lifestyle content creator sharing outfits, styling and everyday life.</p>
     <div class="grid2" style="margin-top:22px">
       <div class="tt">
-        <a href="https://vt.tiktok.com/ZSsm5Uqjn/"><span class="ph"><img src="assets/tt-styling.jpg" alt=""></span>Try on &amp; styling</a>
-        <a href="https://vt.tiktok.com/ZSsmPWXXo/"><span class="ph"><img src="assets/tt-fits.jpg" alt=""></span>Fittings &amp; product picks</a>
-        <a href="https://vt.tiktok.com/ZSsmP9ygu/"><span class="ph"><img src="assets/tt-tryon.jpg" alt=""></span>Try on</a>
-        <a href="https://vt.tiktok.com/ZSsmPKxru/"><span class="ph"><img src="assets/tt-imani.jpg" alt=""></span>Imani Vintage London pop-up vlog</a>
+        <div class="ttc" tabindex="0" role="button" aria-label="Play Try on and styling with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-styling.jpg"><source src="assets/tt-styling.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSsm5Uqjn/">Watch on TikTok ↗</a></span>Try on &amp; styling</div>
+        <div class="ttc" tabindex="0" role="button" aria-label="Play Fittings and product picks with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-fits.jpg"><source src="assets/tt-fits.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSsmPWXXo/">Watch on TikTok ↗</a></span>Fittings &amp; product picks</div>
+        <div class="ttc" tabindex="0" role="button" aria-label="Play Try on with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-tryon.jpg"><source src="assets/tt-tryon.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSsmP9ygu/">Watch on TikTok ↗</a></span>Try on</div>
       </div>
       <div>
         <p><b>My content includes</b></p>
@@ -465,11 +477,11 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
         <li>Fashion &amp; lifestyle content creator, TikTok and Substack</li>
         <li>B.Eng. Biomedical and Electrical Engineering, Carleton University (2026)</li>
       </ul>
-      <a class="btn" href="assets/Shalom_Alaka_Resume.pdf">Open my resume (PDF)</a>
+      <a class="btn resume-link" href="assets/Shalom_Alaka_Resume.pdf">Open my resume</a>
       <h3>Tools I use every day</h3>
       <div class="chips" style="color:var(--ink)"><span style="background:rgba(93,10,53,.1)">Google Workspace</span><span style="background:rgba(93,10,53,.1)">Monday.com</span><span style="background:rgba(93,10,53,.1)">Canva</span><span style="background:rgba(93,10,53,.1)">CapCut</span><span style="background:rgba(93,10,53,.1)">Mailchimp</span><span style="background:rgba(93,10,53,.1)">Substack</span><span style="background:rgba(93,10,53,.1)">ChatGPT &amp; Claude</span><span style="background:rgba(93,10,53,.1)">WhatsApp</span><span style="background:rgba(93,10,53,.1)">Python</span></div>
     </div>
-    <a class="paper" href="assets/Shalom_Alaka_Resume.pdf" aria-label="Open my resume as a PDF"><img src="assets/resume.jpg" alt="Shalom Alaka's one-page resume"><span>tap to open the PDF ↗</span></a>
+    <a class="paper resume-link" href="assets/Shalom_Alaka_Resume.pdf" aria-label="Open my resume"><img src="assets/resume.jpg" alt="Shalom Alaka's one-page resume"><span>tap to open my resume ↗</span></a>
   </div>
 </article>
 
@@ -506,13 +518,14 @@ footer .hand{font-size:22px;color:var(--lilac)}
 
 <script>
 {
-/* ===== Your songs =====
-   To play songs right on the page: open the song in Spotify → Share → Copy Song Link,
-   and paste it as "spotify" below. Until then, each song links to Spotify. */
+/* ===== Settings you can change =====
+   RESUME_URL: the link your resume buttons open.
+   TRACKS: each page's song. "spotify" is the song's Spotify link (Share → Copy Song Link). */
+const RESUME_URL = "assets/Shalom_Alaka_Resume.pdf";
 const TRACKS = {
-  itoju:    {artist:"Asake", song:"Lonely at the Top", label:"Itoju Mentoring", color:"#e6f06a", spotify:""},
-  debby:    {artist:"Davido", song:"Unavailable", label:"@debbyourmarketinggenius", color:"#c98bf2", spotify:""},
-  personal: {artist:"Tems", song:"Free Mind", label:"My personal work", color:"#f08bb4", spotify:""}
+  itoju:    {artist:"Asake", song:"Lonely at the Top", label:"Itoju Mentoring", color:"#e6f06a", spotify:"https://open.spotify.com/track/5ZtK8XAVnoaGdBXZWCEVCY"},
+  debby:    {artist:"Davido", song:"Unavailable", label:"@debbyourmarketinggenius", color:"#c98bf2", spotify:"https://open.spotify.com/track/6GJgISyAoxNb8TaMrnLCkq"},
+  personal: {artist:"Tems", song:"Free Mind", label:"My personal work", color:"#f08bb4", spotify:"https://open.spotify.com/track/2mzM4Y0Rnx2BDZqRnhQ5Q6"}
 };
 const FOLDERS = [
   ["about","About me"],["itoju","Itoju Mentoring"],["debby","Debby Our Marketing"],
@@ -524,25 +537,54 @@ const cols = {about:"#f08bb4",itoju:"#e6f06a",debby:"#c98bf2",personal:"#f6a23c"
 document.getElementById("folders").innerHTML = FOLDERS.map(([id,n]) => `<button class="folder" data-open="${id}">${folderSvg(cols[id])}<span>${n}</span></button>`).join("");
 document.getElementById("quick").innerHTML = FOLDERS.map(([id,n]) => `<button data-open="${id}">${n}</button>`).join("") + `<button data-open="content">My content</button>`;
 
-const searchUrl = t => "https://open.spotify.com/search/" + encodeURIComponent(t.artist + " " + t.song);
 const trackId = u => (String(u).match(/track\/([A-Za-z0-9]+)/) || [])[1];
+for (const a of document.querySelectorAll(".resume-link")) a.href = RESUME_URL;
 for (const el of document.querySelectorAll(".np[data-track]")) {
-  const t = TRACKS[el.dataset.track], id = trackId(t.spotify);
-  el.innerHTML = id
-    ? `<div class="txt"><small>soundtrack for this page</small><b>${esc(t.artist)} · ${esc(t.song)}</b></div><iframe src="https://open.spotify.com/embed/track/${id}?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media" loading="lazy" title="${esc(t.song)} on Spotify"></iframe>`
-    : `<span class="disc"></span><div class="txt"><small>soundtrack for this page</small><b>${esc(t.artist)} · ${esc(t.song)}</b></div><a class="btn" style="margin:0" href="${searchUrl(t)}">Play on Spotify ↗</a>`;
+  const t = TRACKS[el.dataset.track];
+  el.innerHTML = `<span class="disc"></span><div class="txt"><small>now playing on Spotify</small><b>${esc(t.artist)} · ${esc(t.song)}</b></div><div class="spot" id="spot-${el.dataset.track}"></div>`;
 }
 document.getElementById("songs").innerHTML = Object.entries(TRACKS).map(([k,t]) =>
-  `<div class="song" style="--c:${t.color}"><span class="disc"></span><div><b>${esc(t.artist)} · ${esc(t.song)}</b><small>the soundtrack for ${esc(t.label)}</small></div><button class="pick" data-pick="${k}">Set the vibe</button><a href="${t.spotify ? esc(t.spotify) : searchUrl(t)}">Spotify ↗</a></div>`).join("");
+  `<div class="song" style="--c:${t.color}"><span class="disc"></span><div><b>${esc(t.artist)} · ${esc(t.song)}</b><small>the soundtrack for ${esc(t.label)}</small></div><button class="pick" data-pick="${k}">Set the vibe</button></div>`).join("");
 
 /* now playing + record player */
 const player = document.getElementById("player"), np = document.getElementById("np");
 function setVibe(k){
   const t = TRACKS[k];
+  playSong(k);
   np.textContent = t.artist + " · " + t.song;
   player.classList.add("playing");
   document.getElementById("screen").classList.add("playing");
   for (const s of document.querySelectorAll(".song")) s.classList.toggle("on", s.querySelector("[data-pick]").dataset.pick === k);
+}
+
+/* music: Spotify's official embed player, started when a page opens */
+let api = null; const ctrls = {};
+function makeCtrl(k){
+  const id = trackId(TRACKS[k].spotify), el = document.getElementById("spot-" + k);
+  if (!api || !id || !el || ctrls[k]) return;
+  ctrls[k] = "loading";
+  api.createController(el, {uri: "spotify:track:" + id, width: "100%", height: 80}, c => { ctrls[k] = c; });
+}
+window.onSpotifyIframeApiReady = a => { api = a; for (const k in TRACKS) makeCtrl(k); };
+function pauseSongs(except){ for (const k in ctrls) if (k !== except && ctrls[k] && ctrls[k].pause) ctrls[k].pause(); }
+function playSong(k){
+  pauseSongs(k);
+  const c = ctrls[k];
+  if (c && c.play) { try { c.play(); } catch {} return; }
+  makeCtrl(k);
+  let n = 0; const wait = setInterval(() => { const d = ctrls[k]; n++;
+    if (d && d.play){ clearInterval(wait); try { d.play(); } catch {} } else if (n > 30) clearInterval(wait); }, 200);
+}
+
+/* TikTok previews: play silently, tap for sound */
+function muteAll(except){ for (const c of document.querySelectorAll(".ttc")) if (c !== except){ c.classList.remove("on"); c.querySelector("video").muted = true; } }
+function startPreviews(){ for (const v of document.querySelectorAll(".ttc video")) { v.muted = true; v.play().catch(() => {}); } }
+function stopPreviews(){ muteAll(null); for (const v of document.querySelectorAll(".ttc video")) v.pause(); }
+function tapTikTok(card){
+  const v = card.querySelector("video");
+  if (card.classList.contains("on")) { v.muted = !v.muted; return; }
+  muteAll(card); pauseSongs(null);
+  card.classList.add("on"); v.muted = false; v.currentTime = 0; v.play().catch(() => {});
 }
 
 /* windows */
@@ -553,9 +595,13 @@ function show(id){
   for (const w of document.querySelectorAll(".win")) w.classList.toggle("on", w.id === id);
   ov.classList.toggle("on", !!id);
   document.body.style.overflow = id ? "hidden" : "";
+  if (id !== "personal") stopPreviews();
   if (id){ const w = document.getElementById(id); w.scrollTop = 0; w.querySelector(".x").focus({preventScroll:true});
-    if (TRACKS[id]) setVibe(id); }
-  else if (last) last.focus({preventScroll:true});
+    if (TRACKS[id]) setVibe(id); else pauseSongs(null);
+    if (id === "personal") startPreviews();
+    for (const v of document.querySelectorAll(".vidpol video")) { if (id === "itoju") { v.muted = true; v.play().catch(() => {}); } else v.pause(); }
+    for (const p of document.querySelectorAll(".vidpol")) p.classList.remove("on"); }
+  else { for (const v of document.querySelectorAll(".vidpol video")) v.pause(); pauseSongs(null); player.classList.remove("playing"); document.getElementById("screen").classList.remove("playing"); if (last) last.focus({preventScroll:true}); }
 }
 function route(){ const h = location.hash.slice(1); show(ids.has(h) ? h : null); }
 document.addEventListener("click", e => {
@@ -563,11 +609,15 @@ document.addEventListener("click", e => {
   if (o){ last = o; if (location.hash === "#" + o.dataset.open) route(); else location.hash = o.dataset.open; return; }
   if (e.target.closest("[data-close]") || e.target === ov){ history.replaceState(null, "", location.pathname + location.search); show(null); return; }
   const p = e.target.closest("[data-pick]"); if (p){ setVibe(p.dataset.pick); return; }
-  const img = e.target.closest(".pics img, img.zoom");
+  const tt = e.target.closest(".ttc"); if (tt && !e.target.closest(".go")){ tapTikTok(tt); return; }
+  const vp = e.target.closest(".vidpol"); if (vp){ const v = vp.querySelector("video"); v.muted = !v.muted; vp.classList.toggle("on", !v.muted); if (!v.muted){ pauseSongs(null); v.currentTime = 0; } v.play().catch(() => {}); return; }
+  const img = e.target.closest(".pics img, img.zoom, img.zoomable");
   if (img){ const lb = document.getElementById("lb"); lb.querySelector("img").src = img.src; lb.querySelector("img").alt = img.alt; lb.querySelector("p").textContent = img.dataset.cap ? img.dataset.cap.replace(/&amp;/g,"&") : ""; lb.classList.add("on"); return; }
   if (e.target.closest("#lb")) document.getElementById("lb").classList.remove("on");
 });
 document.addEventListener("keydown", e => {
+  const tt = e.target.closest && e.target.closest(".ttc");
+  if (tt && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); tapTikTok(tt); return; }
   if (e.key !== "Escape") return;
   const lb = document.getElementById("lb");
   if (lb.classList.contains("on")) lb.classList.remove("on");
@@ -587,5 +637,6 @@ const tick = () => clock.textContent = new Date().toLocaleString([], {weekday:"s
 tick(); setInterval(tick, 30000);
 }
 </script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
 </body>
 </html>
