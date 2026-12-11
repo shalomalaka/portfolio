@@ -253,7 +253,7 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
 .tt video{width:100%;height:100%;object-fit:cover;display:block;background:#111}
 .snd{position:absolute;left:8px;top:8px;background:rgba(0,0,0,.55);color:#fff;font-size:11px;padding:3px 8px;border-radius:999px}
 .ttc.on .snd{background:var(--lime);color:var(--ink)}
-.go{display:none;position:absolute;left:8px;right:8px;bottom:10px;justify-content:center;background:var(--lime);color:var(--ink);font-weight:700;font-size:13px;padding:9px 6px;border-radius:999px;text-decoration:none}
+.go{display:none;position:absolute;left:8px;right:8px;bottom:10px;justify-content:center;background:var(--lime);color:var(--ink);font-weight:700;font-size:12px;white-space:nowrap;padding:8px 4px;border-radius:999px;text-decoration:none}
 .ttc.on .go{display:flex}
 .apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
 .app{display:flex;flex-direction:column;align-items:center;gap:8px;padding:20px 10px;border-radius:16px;background:rgba(0,0,0,.22);text-decoration:none;font-weight:700}
@@ -396,9 +396,9 @@ ul.tick{margin:8px 0 0;padding-left:20px}ul.tick li{margin:4px 0}
     <p class="sub">Fashion and lifestyle content creator sharing outfits, styling and everyday life.</p>
     <div class="grid2" style="margin-top:22px">
       <div class="tt">
-        <div class="ttc" tabindex="0" role="button" aria-label="Play Try on and styling with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-styling.jpg"><source src="assets/tt-styling.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSsm5Uqjn/">Watch on TikTok ↗</a></span>Try on &amp; styling</div>
-        <div class="ttc" tabindex="0" role="button" aria-label="Play Fittings and product picks with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-fits.jpg"><source src="assets/tt-fits.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSsmPWXXo/">Watch on TikTok ↗</a></span>Fittings &amp; product picks</div>
-        <div class="ttc" tabindex="0" role="button" aria-label="Play Try on with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-tryon.jpg"><source src="assets/tt-tryon.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSsmP9ygu/">Watch on TikTok ↗</a></span>Try on</div>
+        <div class="ttc" tabindex="0" role="button" aria-label="Play Styling outfits with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-styling.jpg"><source src="assets/tt-styling.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSGj9uQTq/">Watch on TikTok ↗</a></span>Styling outfits</div>
+        <div class="ttc" tabindex="0" role="button" aria-label="Play Outfit of the day with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-ootd.jpg"><source src="assets/tt-ootd.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSGj9Pxab/">Watch on TikTok ↗</a></span>Outfit of the day</div>
+        <div class="ttc" tabindex="0" role="button" aria-label="Play Try on with sound"><span class="ph"><video muted loop playsinline preload="metadata" poster="assets/tt-tryon.jpg"><source src="assets/tt-tryon.mp4" type="video/mp4"></video><span class="snd">tap for sound</span><a class="go" href="https://vt.tiktok.com/ZSGj99Tmr/">Watch on TikTok ↗</a></span>Try on</div>
       </div>
       <div>
         <p><b>My content includes</b></p>
@@ -521,7 +521,7 @@ footer .hand{font-size:22px;color:var(--lilac)}
 /* ===== Settings you can change =====
    RESUME_URL: the link your resume buttons open.
    TRACKS: each page's song. "spotify" is the song's Spotify link (Share → Copy Song Link). */
-const RESUME_URL = "assets/Shalom_Alaka_Resume.pdf";
+const RESUME_URL = "https://shalomalaka.github.io/resume/";
 const TRACKS = {
   itoju:    {artist:"Asake", song:"Lonely at the Top", label:"Itoju Mentoring", color:"#e6f06a", spotify:"https://open.spotify.com/track/5ZtK8XAVnoaGdBXZWCEVCY"},
   debby:    {artist:"Davido", song:"Unavailable", label:"@debbyourmarketinggenius", color:"#c98bf2", spotify:"https://open.spotify.com/track/6GJgISyAoxNb8TaMrnLCkq"},
